@@ -2,6 +2,12 @@
 
 Learn wasm and zig at the same time.
 
+## Quick start
+
+```sh
+zig build -Dtarget=wasm32-wasi
+```
+
 ## wasm allocator
 
 Allocator that fits WASM perfectly.
