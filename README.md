@@ -37,5 +37,16 @@ Zig in Depth: Web Assembly (WASM) by Dude the Builder.
 He provides a code repo.
 Look for 39_wasm/.
 
+https://blog.mjgrzymek.com/blog/zigwasm
+
+
+Porting my game to the web by Samarth Hattangady
+https://zig.news/samhattangady/porting-my-game-to-the-web-4194
+
+https://github.com/10aded/Zig-WebGL-WASM-Examples
+
+https://github.com/Nathan-Franck/LudumDare-Games/blob/master/LudumDare55-Summoning%2FReadme.md
+
+https://tchayen.com/using-zig-for-writing-opengl-in-browsers
 
 
