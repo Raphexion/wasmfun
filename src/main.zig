@@ -1,25 +1,16 @@
-const std = @import("std");
-const allocator = std.heap.wasm_allocator;
+var game: Game = undefined;
+var renderer: Renderer = undefined;
 
-// We export the following functions to JS land
-
-pub export fn add(a: i32, b: i32) i32 {
-    return a +% b;
+export fn init() void {
+    var game = Game.init();
+    var renderer = Renderer.init();
 }
 
-pub export fn sub(a: i32, b: i32) i32 {
-    return a -% b;
+export fn handle_input(input: Input) void {
+    game.handle_input(input);
 }
 
-// Called from JS but turns around and calls back to JS
-// in order to log to the JS console.
-pub export fn zlog(ptr: [*]const u8, len: usize) void {
-    jsLog(ptr, len);
-}
-
-// We import this function from the JS-land.
-extern "env" fn jsLog(ptr: [*]const u8, len: usize) void;
-
-pub fn main() !void {
-    std.debug.print("Hello world\n", .{});
+export fn update_and_render() void {
+    game.update();
+    renderer.render(game);
 }
